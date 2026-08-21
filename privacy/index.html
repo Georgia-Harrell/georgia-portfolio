@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Relics &amp; Returns</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="../styles.css" />
   <style>
     .privacy-wrap {
       max-width: 760px;
@@ -67,7 +67,7 @@
     <a href="/" class="back-link">← Back to Portfolio</a>
 
     <h1>Privacy Policy</h1>
-    <p class="subtitle">Relics &amp; Returns &nbsp;·&nbsp; Last updated: June 10, 2026</p>
+    <p class="subtitle">Relics &amp; Returns &nbsp;·&nbsp; Last updated: August 21, 2026</p>
 
     <p>Relics &amp; Returns ("the App") is an independently developed Android application built by Georgia Harrell. This Privacy Policy explains what information is collected, how it is used, and your rights regarding that information.</p>
 
@@ -76,6 +76,8 @@
       <li><strong>Account information:</strong> Email address and optional display name and phone number provided during sign-up or profile setup.</li>
       <li><strong>App content:</strong> Photos you take or upload for item scanning, item details you save to your collection, and marketplace listings you create.</li>
       <li><strong>Messages:</strong> In-app messages sent between buyers and sellers on the marketplace.</li>
+      <li><strong>Approximate location:</strong> If you choose to enter a ZIP code, it is stored on your profile and converted to approximate coordinates so the App can show how far away a listing is. The App does not request or use your device's location permission, and it never collects your precise or real-time location. Entering a ZIP code is optional; leaving it blank simply disables distance filtering.</li>
+      <li><strong>Notification tokens:</strong> If you enable push notifications, a device notification token is stored so the App can alert you when someone claims or messages you about a listing.</li>
       <li><strong>Usage data:</strong> Number of scans performed per day, subscription tier, and timestamps associated with app activity.</li>
     </ul>
 
@@ -84,7 +86,8 @@
       <li>To provide core app features: item scanning, eBay price lookups, collection management, and the marketplace.</li>
       <li>To authenticate your account and keep your data secure.</li>
       <li>To enforce daily scan limits based on your subscription tier.</li>
-      <li>To send transactional email notifications (e.g., when a listing is claimed).</li>
+      <li>To show the approximate distance between you and a listing, and to let you filter listings by distance.</li>
+      <li>To send transactional email and push notifications (e.g., when a listing is claimed or you receive a message).</li>
     </ul>
 
     <h2>Third-Party Services</h2>
@@ -93,6 +96,13 @@
       <li><strong>Supabase</strong> — database, authentication, and file storage.</li>
       <li><strong>Anthropic Claude API</strong> — AI-powered item identification from photos.</li>
       <li><strong>eBay API</strong> — retrieval of publicly available sold listing prices.</li>
+      <li><strong>Discogs API</strong> — vinyl and music pricing data.</li>
+      <li><strong>Pokémon TCG API</strong> — Pokémon card pricing data.</li>
+      <li><strong>Scryfall API</strong> — Magic: The Gathering card pricing data.</li>
+      <li><strong>Numista API</strong> — coin pricing data.</li>
+      <li><strong>CardSight API</strong> — sports card pricing data.</li>
+      <li><strong>Zippopotam.us</strong> — converts a ZIP code into approximate coordinates so distances between listings can be calculated. Only the ZIP code is sent; no account information accompanies it.</li>
+      <li><strong>Firebase Cloud Messaging (Google)</strong> — delivery of push notifications to your device.</li>
       <li><strong>Google Play Billing</strong> — in-app subscription purchases.</li>
       <li><strong>Resend</strong> — transactional email delivery.</li>
     </ul>
@@ -101,10 +111,12 @@
     <p>Your data is stored securely on Supabase servers. Photos uploaded for scanning are used solely to identify the item and are not shared with third parties beyond the AI identification service. Reasonable security measures are in place, but no method of transmission over the internet is 100% secure.</p>
 
     <h2>Data Sharing</h2>
-    <p>Your data is never sold. Information is only shared with the third-party services listed above as necessary to operate the App. Marketplace listings and display names are visible to other users of the App by design.</p>
+    <p>Your data is never sold. Information is only shared with the third-party services listed above as necessary to operate the App.</p>
+    <p>Some information is visible to other users of the App by design. When you post a listing, other users can see your display name, profile photo, seller rating, number of completed sales, your other active listings, and — if you have entered a ZIP code — the approximate distance between you and them. Your exact ZIP code, email address and phone number are never shown to other users.</p>
 
     <h2>Your Rights</h2>
-    <p>You may request deletion of your account and associated data at any time by contacting us at the email below. You can update your display name and phone number directly within the App under the Account tab.</p>
+    <p>You may request deletion of your account and all associated data at any time. Instructions are on the <a href="/delete-account">Delete Your Account</a> page, and requests are processed within 7 business days.</p>
+    <p>You can update your display name, phone number and ZIP code directly within the App under the Account tab. Clearing your ZIP code stops distance from being shown to other users.</p>
 
     <h2>Children's Privacy</h2>
     <p>Relics &amp; Returns is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13.</p>

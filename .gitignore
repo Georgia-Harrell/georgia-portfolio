@@ -1,0 +1,7 @@
+# Visual Studio local state — machine-specific, never belongs in the repo
+.vs/
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
