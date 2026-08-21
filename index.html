@@ -398,11 +398,12 @@
           <article class="project-card reveal-up" data-category="mobile">
             <div class="pcard-top">
               <span class="pcard-emoji" aria-hidden="true">🏺</span>
-              <span class="pcard-wip" style="background:rgba(99,180,220,.15);color:#63b8dc;" aria-label="Internal Testing">Internal Testing on Google Play</span>
+              <!-- When production rollout begins, change this to "Live on Google Play". -->
+              <span class="pcard-wip" style="background:rgba(99,180,220,.15);color:#63b8dc;" aria-label="Closed Testing">Closed Testing on Google Play</span>
             </div>
             <h3 class="pcard-title">Relics &amp; Returns</h3>
             <p class="pcard-desc">
-              A production Android app for antique and thrift resellers — snap a photo of any item, get an AI-powered identification and eBay resale value estimate, then manage your entire inventory with notes, pricing tiers, and multi-angle photo galleries.
+              A production Android app for thrift and antique resellers. Photograph any item to get an AI identification, live eBay pricing and a Flip Score grading whether it is worth buying — then track it, or sell it to another user in the built-in marketplace with messaging, buyer protection and two-way ratings.
             </p>
             <div class="rr-screenshots" aria-label="App screenshots">
               <img src="./assets/relics/rr1.jpg" alt="Relics &amp; Returns scan screen" loading="lazy">
@@ -411,20 +412,25 @@
               <img src="./assets/relics/rr4.jpg" alt="Relics &amp; Returns edit item screen" loading="lazy">
             </div>
             <ul class="pcard-features">
-              <li>AI item identification via camera scan or gallery photo</li>
-              <li>eBay resale value estimates with flip-score analysis</li>
-              <li>Full collection manager — notes, pricing tiers, multi-image support</li>
-              <li>Marketplace tab to list, claim, and sell items to other users</li>
+              <li>AI item identification from a camera scan or gallery photo</li>
+              <li>Live eBay pricing plus five specialist guides for cards, coins and vinyl</li>
+              <li>Flip Score grading (A+ to F) from margin, demand and sell-through</li>
+              <li>Peer-to-peer marketplace — listings, messaging, buyer protection, two-way ratings</li>
+              <li>Distance filtering from a ZIP code, with no location permission required</li>
+              <li>Zero API keys on the device — all six vendor credentials proxied through authenticated Supabase Edge Functions</li>
               <li>Supabase backend — PostgreSQL, Row Level Security, cloud image storage</li>
-              <li>Subscription tiers (Free / Flipper / Pro / Power / Business)</li>
+              <li>Five subscription tiers with quota enforcement in Postgres, not the client</li>
             </ul>
             <div class="tech-tags">
               <span class="ttag">C# MAUI</span>
-              <span class="ttag">.NET 9</span>
+              <span class="ttag">.NET 10</span>
               <span class="ttag">Supabase</span>
               <span class="ttag">PostgreSQL</span>
+              <span class="ttag">Edge Functions</span>
+              <span class="ttag">Deno</span>
               <span class="ttag">XAML</span>
               <span class="ttag">CommunityToolkit.Mvvm</span>
+              <span class="ttag">Firebase FCM</span>
               <span class="ttag">Android</span>
               <span class="ttag">Google Play</span>
             </div>
