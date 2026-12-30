@@ -1,0 +1,43 @@
+/* Terms, Privacy and Delete Account pages for Relics & Returns. Uses the app's own colors and
+   shares nothing with the portfolio's styles.css, so neither can change the other. */
+* { box-sizing: border-box; }
+html { background: #0D0F14; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0 auto; max-width: 760px; padding: 32px 20px 64px;
+  color: #C9CDD6; background: #0D0F14;
+  font: 16px/1.7 "Open Sans", "Segoe UI", Roboto, system-ui, sans-serif;
+  overflow-wrap: break-word;
+}
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+header img { width: 56px; height: 56px; border: 1px solid #2A2B35; border-radius: 13px; }
+header span { color: #fff; font-size: 1.15rem; font-weight: 600; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 36px; }
+nav a {
+  padding: 8px 16px; border: 1px solid #2A2B35; border-radius: 20px;
+  color: #C9CDD6; background: #1A1B23; font-size: .9rem; text-decoration: none;
+}
+nav a:hover { border-color: #F59E0B; }
+nav a[aria-current] { color: #0D0F14; background: #F59E0B; border-color: #F59E0B; font-weight: 600; }
+h1 { margin: 0 0 4px; color: #fff; font-size: 2rem; line-height: 1.25; }
+h2 { margin: 0 0 10px; color: #F59E0B; font-size: 1.1rem; line-height: 1.4; }
+.subtitle { margin: 0 0 24px; color: #9CA3B0; font-size: .95rem; }
+p { margin: 0 0 12px; }
+ul { margin: 8px 0 12px; padding-left: 22px; }
+li { margin-bottom: 6px; }
+li::marker { color: #F59E0B; }
+strong { color: #fff; }
+a { color: #FBBF24; }
+a:focus-visible { outline: 2px solid #F59E0B; outline-offset: 3px; }
+section { margin-top: 16px; padding: 22px; background: #1A1B23; border-radius: 16px; }
+section > :last-child { margin-bottom: 0; }
+.step { display: flex; gap: 14px; margin: 14px 0; }
+.step > :last-child { min-width: 0; }
+.step-num {
+  flex: 0 0 28px; height: 28px; border-radius: 50%;
+  color: #0D0F14; background: #F59E0B; font-size: .85rem; font-weight: 700; line-height: 28px; text-align: center;
+}
+.email-btn {
+  display: inline-block; margin-top: 8px; padding: 13px 24px; border-radius: 14px;
+  color: #0D0F14; background: #F59E0B; font-weight: 600; text-decoration: none;
+}
+footer { margin-top: 32px; color: #9CA3B0; font-size: .85rem; }
